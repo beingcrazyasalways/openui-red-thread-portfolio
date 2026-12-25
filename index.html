@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- Adapted to standalone HTML from the OpenUI-generated artifact 'Suryansh Thakur Portfolio Preview' (OpenUI Lang report, artifact art_u7-QglX4HTXyuoE-s8UqX). Content/design preserved; rendering layer rewritten so it runs in any browser. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suryansh Thakur — Delhi to Tokyo, One Red Thread</title>
+<meta name="description" content="Mobile-first editorial portfolio preview: Delhi to Tokyo, one red thread. Co-founder of Sahavia — websites, AI automation, game-like products.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf6ef;--ink:#141210;--red:#e63b2e;--mut:#6f675c;--card:#fffdf8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+#loader{position:fixed;inset:0;background:var(--paper);z-index:50;display:grid;place-items:center;transition:opacity .7s,visibility .7s}
+#loader.done{opacity:0;visibility:hidden}.load{text-align:center;width:min(80vw,340px)}.load small{letter-spacing:.35em;font-size:11px;color:var(--mut)}
+.load h2{font-family:Fraunces,serif;font-weight:300;font-size:28px;margin:14px 0}.track{height:2px;background:#e8dfd2;overflow:hidden;border-radius:2px}
+#bar{height:100%;width:0;background:var(--red);transition:width .2s}#pct{font-family:Fraunces,serif;font-size:44px;margin-top:12px}
+.wrap{max-width:1060px;margin:auto;padding:0 22px 90px;position:relative}
+.thread{position:absolute;left:34px;top:120px;bottom:60px;width:2px;background:linear-gradient(var(--red),var(--red));opacity:.85}
+@media(min-width:760px){.thread{left:50%}}
+header{display:flex;justify-content:space-between;padding:26px 0;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.hero{padding:8vh 0 10vh;position:relative}.kicker{color:var(--red);letter-spacing:.3em;font-size:12px;text-transform:uppercase;font-weight:700}
+h1{font-family:Fraunces,serif;font-weight:900;line-height:.92;font-size:clamp(56px,15vw,150px);letter-spacing:-.02em;margin:18px 0}
+h1 em{font-weight:300;font-style:italic;color:var(--red)}
+.sub{font-size:clamp(17px,2.6vw,22px);line-height:1.55;max-width:620px;color:#33302b}.jp{color:var(--mut);letter-spacing:.2em;margin-top:16px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:42px;max-width:680px}
+.metric{border-top:2px solid var(--ink);padding-top:10px}.metric b{font-family:Fraunces,serif;font-size:34px;display:block}.metric span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.12em}
+section{position:relative;padding:64px 0 20px 52px}@media(min-width:760px){section{padding-left:0;width:46%}section:nth-of-type(even){margin-left:54%}}
+.station{position:absolute;left:26px;top:70px;width:18px;height:18px;border-radius:50%;background:var(--paper);border:3px solid var(--red);z-index:2}
+@media(min-width:760px){.station{left:auto;right:-9.5%}section:nth-of-type(even) .station{right:auto;left:-9.5%}}
+.num{color:var(--red);font-weight:700;letter-spacing:.25em;font-size:12px}h2{font-family:Fraunces,serif;font-size:clamp(34px,7vw,56px);line-height:1.02;margin:10px 0 14px;font-weight:600}
+p{line-height:1.65;color:#3a362f}.cards{display:grid;gap:14px;margin-top:26px}
+.card{background:var(--card);border:1px solid #eadfcd;border-radius:18px;padding:22px;box-shadow:0 18px 40px rgba(60,40,20,.08);transform:perspective(900px) rotateX(2deg);transition:transform .35s}
+.card:hover{transform:perspective(900px) rotateX(0) translateY(-4px)}.card h3{font-family:Fraunces,serif;font-size:24px;margin-bottom:8px}.tag{display:inline-block;color:var(--red);border:1px solid var(--red);border-radius:99px;padding:3px 10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.carousel{perspective:1200px;margin-top:26px}.stage{position:relative;height:340px;transform-style:preserve-3d}
+.slide{position:absolute;inset:0;background:var(--ink);color:var(--paper);border-radius:22px;padding:28px;transition:all .55s cubic-bezier(.2,.8,.2,1);box-shadow:0 30px 60px rgba(20,18,16,.25)}
+.slide h3{font-family:Fraunces,serif;font-size:38px;line-height:1.05;margin:10px 0}.slide p{color:#e9e1d3}.slide .tag{color:#ffb3ab;border-color:#ffb3ab}
+.nav{display:flex;gap:10px;margin-top:16px;align-items:center}button{cursor:pointer;border:1px solid var(--ink);background:transparent;border-radius:99px;padding:10px 18px;font:inherit;font-weight:600}
+button:hover{background:var(--ink);color:var(--paper)}.dots{letter-spacing:.3em;color:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.cta a{background:var(--red);color:#fff;text-decoration:none;padding:14px 22px;border-radius:99px;font-weight:700}.cta a.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+footer{padding:70px 0 10px;text-align:center;color:var(--mut);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.spark{position:absolute;color:var(--red);animation:tw 2.4s infinite}@keyframes tw{50%{opacity:.15;transform:scale(.7) rotate(40deg)}}
+.reveal{opacity:0;transform:translateY(26px);transition:all .8s}.reveal.in{opacity:1;transform:none}
+</style></head><body>
+<div id="loader"><div class="load"><small>DELHI → TOKYO</small><h2>One red thread</h2><div class="track"><div id="bar"></div></div><div id="pct">0%</div><small>デリーから東京へ</small></div></div>
+<div class="wrap"><div class="thread"></div>
+<header><span>Sahavia</span><span>Delhi ⇄ Tokyo</span></header>
+<div class="hero"><span class="spark" style="right:8%;top:12%">✦</span><span class="spark" style="right:22%;top:34%;animation-delay:.7s">✦</span>
+<div class="kicker">Portfolio Preview · デリーから東京へ</div><h1>SURYANSH<br><em>Thakur</em></h1>
+<p class="sub">Co-founder of <b>Sahavia</b>. I build websites, AI automation and game-like products — bridging Delhi's engineering craft with Tokyo's design precision, along one red thread.</p>
+<p class="jp">ウェブ制作 · AI自動化 · ゲームのようなプロダクト</p>
+<div class="metrics"><div class="metric"><b>4</b><span>Station stops</span></div><div class="metric"><b>3</b><span>Featured projects</span></div><div class="metric"><b>2</b><span>Hubs · Delhi &amp; Tokyo</span></div></div></div>
+
+<section class="reveal"><span class="station"></span><div class="num">STATION 01 · デリー</div><h2>Delhi — origin &amp; studio base</h2>
+<p>Sahavia HQ. Crafting high-performance digital environments where complex AI automation feels effortlessly tactile and editorial.</p>
+<div class="cards">
+<div class="card"><span class="tag">Web</span><h3>Custom Web Architecture</h3><p>High-performance editorial websites, 3D interactive canvases and bespoke design systems built for scale.</p></div>
+<div class="card"><span class="tag">AI</span><h3>AI Automation &amp; Agents</h3><p>Custom LLM integrations, autonomous multi-step workflows, RAG pipelines and conversational guides like Shiv.</p></div>
+<div class="card"><span class="tag">Play</span><h3>Game-Like Products</h3><p>Reward-driven onboarding, spatial UI mechanics and playful micro-interactions with immersive layered depth.</p></div></div></section>
+
+<section class="reveal"><span class="station"></span><div class="num">STATION 02 · 制作</div><h2>Craft — what I build</h2>
+<p>Three pillars, one thread: editorial web architecture, intelligent automation, and game-like interaction — engineered for speed, finished with bespoke aesthetics.</p></section>
+
+<section class="reveal"><span class="station"></span><div class="num">STATION 03 · 実績</div><h2>Selected work</h2>
+<p>Each project is a node along the red thread. Swipe or use the arrows — the carousel tilts in 3D.</p>
+<div class="carousel"><div class="stage" id="stage">
+<article class="slide"><span class="tag">Active Studio · Delhi / Global</span><h3>Sahavia</h3><p>Web &amp; AI automation studio. Co-founder &amp; lead architect — Next.js, Three.js, Python, Tailwind.</p></article>
+<article class="slide"><span class="tag">Live Alpha · EN / JP</span><h3>Shiv — AI Guide</h3><p>Bilingual AI companion in English and Japanese. Product creator &amp; AI designer — LLM APIs, LangChain, vector search.</p></article>
+<article class="slide"><span class="tag">Enterprise NDA · Fintech</span><h3>Confidential Finance Client</h3><p>High-security fintech workflow &amp; automation dashboard, anonymised. Principal systems consultant — React, Go, micro-frontends.</p></article>
+</div><div class="nav"><button id="prev" aria-label="Previous project">← Prev</button><button id="next" aria-label="Next project">Next →</button><span class="dots" id="dots">● ○ ○</span></div></div></section>
+
+<section class="reveal"><span class="station"></span><div class="num">STATION 04 · 東京</div><h2>Tokyo — next horizon</h2>
+<p>Bringing Delhi's hyper-scalable technical execution to Japan's minimal, high-consideration product design — localised AI companions, high-impact web platforms and automated workflows for Tokyo partners.</p>
+<div class="cta"><a href="mailto:hello@sahavia.example">Connect with Suryansh</a><a class="alt" href="#">Request studio deck</a></div></section>
+<footer>One red thread · Delhi → Tokyo · © 2026 Suryansh Thakur</footer></div>
+<script>
+let p=0;const bar=document.getElementById('bar'),pct=document.getElementById('pct');
+const iv=setInterval(()=>{p=Math.min(100,p+Math.random()*16);bar.style.width=p+'%';pct.textContent=Math.floor(p)+'%';
+if(p>=100){clearInterval(iv);setTimeout(()=>document.getElementById('loader').classList.add('done'),350)}},140);
+const slides=[...document.querySelectorAll('.slide')];let i=0;
+function render(){slides.forEach((s,k)=>{let d=(k-i+slides.length)%slides.length;if(d>1)d-=slides.length;
+s.style.transform=`translateX(${d*46}px) rotateY(${-d*22}deg) scale(${1-Math.abs(d)*.08})`;
+s.style.opacity=Math.abs(d)>1?0:1-Math.abs(d)*.35;s.style.zIndex=10-Math.abs(d);s.style.pointerEvents=d?'none':'auto'});
+document.getElementById('dots').textContent=slides.map((_,k)=>k===i?'●':'○').join(' ')}
+const go=d=>{i=(i+d+slides.length)%slides.length;render()};
+document.getElementById('next').onclick=()=>go(1);document.getElementById('prev').onclick=()=>go(-1);
+let x0=null;const st=document.getElementById('stage');
+st.addEventListener('touchstart',e=>x0=e.touches[0].clientX);st.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?1:-1);x0=null});
+render();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
